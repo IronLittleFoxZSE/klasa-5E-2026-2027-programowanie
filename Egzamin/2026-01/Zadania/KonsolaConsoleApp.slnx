@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="KonsolaConsoleApp/KonsolaConsoleApp.csproj" />
+  <Project Path="MobilnaMauiApp/MobilnaMauiApp.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>

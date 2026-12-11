@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage x:Class="MobilnaMauiApp.MainPage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Name="thisPage"
+             BackgroundColor="#2E7CB8"
+             BindingContext="{x:Reference thisPage}">
+
+    <ScrollView>
+        <StackLayout>
+            <Image HeightRequest="200"
+                   Source="{Binding Pytanie.NazwaPliku}"
+                   VerticalOptions="Center" />
+            <Label FontSize="20"
+                   Text="{Binding Pytanie.Tresc}"
+                   TextColor="White"
+                   VerticalOptions="Center" />
+            <StackLayout RadioButtonGroup.GroupName="Odpowiedzi"
+                         RadioButtonGroup.SelectedValue="{Binding WybranaOdpowiedz}">
+                <RadioButton Content="{Binding Pytanie.TrescA}"
+                             TextColor="White"
+                             Value="A" />
+                <RadioButton Content="{Binding Pytanie.TrescB}"
+                             TextColor="White"
+                             Value="B" />
+                <RadioButton Content="{Binding Pytanie.TrescC}"
+                             TextColor="White"
+                             Value="C" />
+            </StackLayout>
+            
+            <Button Clicked="Button_Clicked"
+                    Text="DALEJ"
+                    VerticalOptions="Center" />
+        </StackLayout>
+    </ScrollView>
+
+</ContentPage>
